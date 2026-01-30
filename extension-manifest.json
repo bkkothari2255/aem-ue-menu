@@ -1,0 +1,13 @@
+{
+  "name": "user4-ue-menu",
+  "id": "user4-ue-menu",
+  "description": "Universal Editor Header Menu button",
+  "version": "0.0.1",
+  "headerMenuButtons": [
+    {
+      "label": "Helloworld",
+      "needsModal": true,
+      "id": "helloworld"
+    }
+  ]
+}
